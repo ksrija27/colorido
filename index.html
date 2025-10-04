@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>COLORIDO 2024 | R.V.R. & J.C. College of Engineering</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Optional: Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">COLORIDO 2024</a>
+      <button id="nav-toggle" aria-label="toggle nav">☰</button>
+      <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#events">Events</a>
+        <a href="#hospitality">Hospitality</a>
+        <a href="#transport">Transport</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / POSTER -->
+  <section id="home" class="hero">
+    <div class="hero-bg"></div> <!-- parallax gradient -->
+<div class="hero-inner">
+  <img src="rvr.png" alt="Colorido Poster" class="poster" />
+  <div class="hero-overlay above">
+     
+    <h1>COLORIDO 2024</h1>
+    <p class="tag">A National Level Technical, Cultural & Sports Fest</p>
+    <p class="dates">December 27 & 28, 2024</p>
+    <div class="hero-highlights">
+      <span class="prize">💥 Cash Prizes Worth ₹5,00,000</span>
+      <span class="free">🪙 No Registration Fee</span>
+    </div>
+    <div class="hero-actions">
+      <a href="#events" class="btn">View Events</a>
+      <a href="#contact" class="btn outline">Register / Contact</a>
+    </div>
+    <div class="countdown" id="countdown">Loading...</div>
+  </div>
+
+ 
+</div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section" data-aos="fade-right">
+    <div class="container">
+      <h2>About COLORIDO</h2>
+      <p>R.V.R. &amp; J.C. College of Engineering (Autonomous), Guntur proudly presents COLORIDO 2024 — celebrating 39 years of excellence with an energetic blend of technical competitions, cultural performances and sports events. Join students from across the region for two days of fun, innovation and fierce competition.</p>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="section" data-aos="fade-up">
+    <div class="container">
+      <h2>Events</h2>
+      <p class="lead">Click any card to view the included events &amp; competitions.</p>
+
+      <div class="grid">
+        <div class="card" onclick="openModal('cis')" data-aos="zoom-in">
+          <h3>CIS’SOIREE</h3><small>CSE • CSBS • CSD • IT • MCA</small>
+        </div>
+
+        <div class="card" onclick="openModal('ece')" data-aos="zoom-in" data-aos-delay="50">
+          <h3>TECH SPARDHA</h3><small>ECE</small>
+        </div>
+
+        <div class="card" onclick="openModal('eee')" data-aos="zoom-in" data-aos-delay="100">
+          <h3>VIDYUT TARANG</h3><small>EEE</small>
+        </div>
+
+        <div class="card" onclick="openModal('civil')" data-aos="zoom-in" data-aos-delay="150">
+          <h3>CIVIL CARNIVAL</h3><small>CE</small>
+        </div>
+
+        <div class="card" onclick="openModal('che')" data-aos="zoom-in" data-aos-delay="200">
+          <h3>ChECK</h3><small>Chemical</small>
+        </div>
+
+        <div class="card" onclick="openModal('mech')" data-aos="zoom-in" data-aos-delay="250">
+          <h3>MECHMANTRA</h3><small>Mechanical</small>
+        </div>
+
+        <div class="card" onclick="openModal('mba')" data-aos="zoom-in" data-aos-delay="300">
+          <h3>MANMEET</h3><small>MBA • BBA • BBM</small>
+        </div>
+
+        <div class="card" onclick="openModal('cultural')" data-aos="zoom-in" data-aos-delay="350">
+          <h3>CULTURAL & LITERARY</h3><small>Music • Dance • Dramatics • Fashion</small>
+        </div>
+
+        <div class="card" onclick="openModal('sports')" data-aos="zoom-in" data-aos-delay="400">
+          <h3>SPORTS</h3><small>Volleyball • Basket • Tennikoit • Table Tennis</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOSPITALITY -->
+  <section id="hospitality" class="section bg-light" data-aos="fade-left">
+    <div class="container">
+      <h2>Hospitality</h2>
+      <p>Limited hostel accommodation and guest lodging will be available on campus. Participants should register early. Accommodation will be allocated on first-come-first-serve basis; details and contact information are provided in the Contact section.</p>
+    </div>
+  </section>
+
+  <!-- TRANSPORT -->
+  <section id="transport" class="section" data-aos="fade-up">
+    <div class="container">
+      <h2>Transportation</h2>
+      <p>R.V.R. &amp; J.C. College is accessible by road from Guntur and nearby towns. Local shuttle services will operate on event days from major nearby hubs. Exact pick-up points and timings will be announced on the official social channels and at the contact desk.</p>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" class="section bg-light" data-aos="fade-up">
+    <div class="container">
+      <h2>Schedule (Preview)</h2>
+      <div class="schedule-grid">
+        <div class="sch-card">
+          <h4>Day 1 — Dec 27</h4>
+          <ul>
+            <li>Inauguration & Welcome</li>
+            <li>Technical Events — Morning Session</li>
+            <li>Cultural Heats — Evening</li>
+            <li>Welcome Night</li>
+          </ul>
+        </div>
+        <div class="sch-card">
+          <h4>Day 2 — Dec 28</h4>
+          <ul>
+            <li>Workshops & Finals</li>
+            <li>Sports Finals</li>
+            <li>Prize Distribution & Closing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section" data-aos="fade-up">
+    <div class="container">
+      <h2>Gallery / Highlights</h2>
+      <p class="lead">Past color and moments — placeholder images below. Replace them with event photos.</p>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=60" alt="fest 1">
+        <img src="https://images.unsplash.com/photo-1517520287167-4bbf64a00d66?auto=format&fit=crop&w=800&q=60" alt="fest 2">
+        <img src="https://images.unsplash.com/photo-1515165562835-c73fa5f3f5a9?auto=format&fit=crop&w=800&q=60" alt="fest 3">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / QR -->
+  <section id="contact" class="section bg-dark" data-aos="fade-up">
+    <div class="container contact-wrap">
+      <div class="contact-left">
+        <h2>Contact & Registration</h2>
+        <p>For registrations, hospitality and general queries:</p>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> colorido@rvrjcce.ac.in</li>
+          <li><strong>Phone:</strong> +91-XXXXXXXXXX</li>
+          <li><strong>Address:</strong> R.V.R. &amp; J.C. College of Engineering, Chowdavaram, Guntur, Andhra Pradesh</li>
+        </ul>
+        <p><strong>Note:</strong> No registration fee</p>
+      </div>
+      <div class="contact-right">
+        <h3>Scan to Register</h3>
+        <!-- Replace this src with the actual QR image or embed -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://example.com/register" alt="QR code" class="qr">
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" aria-label="close" onclick="closeModal()">×</button>
+      <h3 id="modal-title"></h3>
+      <ul id="modal-list"></ul>
+      <div class="modal-actions">
+        <a href="#contact" class="btn">Register / Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2024 COLORIDO | R.V.R. &amp; J.C. College of Engineering, Guntur</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+  <script> AOS.init({ duration: 900, once: true }); </script>
+</body>
+</html>
